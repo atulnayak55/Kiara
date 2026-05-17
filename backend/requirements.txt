@@ -1,0 +1,5 @@
+fastapi
+google-genai
+python-dotenv
+requests
+uvicorn

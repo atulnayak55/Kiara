@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiara</string>
+    <string name="accessibility_service_name">Kiara Screen Parser</string>
+    <string name="accessibility_service_description">Parses the current screen into a compact action map for Kiara.</string>
+</resources>

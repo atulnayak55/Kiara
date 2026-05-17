@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!backend/.env.example
+env.sh
+local.properties
+
+# Android / Gradle outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Generated artifacts and local captures
+captures/
+dist/
+presentation/
+parsed_*.json
+structured_view.xml
+apk_upload_tmp/
+
+# Local command-line toolchain / reference checkouts
+android-sdk/
+tools/
+downloads/
+ai-edge-gallery/
+
+# Editor/session files
+.idea/
+.vscode/
+.DS_Store

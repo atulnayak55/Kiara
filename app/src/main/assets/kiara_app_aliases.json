@@ -1,0 +1,62 @@
+[
+  {
+    "action": "open_instagram",
+    "aliases": ["instagram", "insta", "ig"],
+    "packages": ["com.instagram.android"]
+  },
+  {
+    "action": "open_whatsapp",
+    "aliases": ["whatsapp", "wa"],
+    "packages": ["com.whatsapp", "com.whatsapp.w4b"]
+  },
+  {
+    "action": "open_gmail",
+    "aliases": ["gmail", "email", "mail"],
+    "packages": ["com.google.android.gm"]
+  },
+  {
+    "action": "open_maps",
+    "aliases": ["maps", "google maps", "navigation"],
+    "packages": ["com.google.android.apps.maps"]
+  },
+  {
+    "action": "open_messages",
+    "aliases": ["messages", "sms", "text messages"],
+    "packages": ["com.google.android.apps.messaging", "com.android.mms"]
+  },
+  {
+    "action": "open_phone",
+    "aliases": ["phone", "dialer", "call"],
+    "packages": ["com.google.android.dialer", "com.android.dialer"]
+  },
+  {
+    "action": "open_contacts",
+    "aliases": ["contacts", "contact book"],
+    "packages": ["com.google.android.contacts", "com.android.contacts"]
+  },
+  {
+    "action": "open_telegram",
+    "aliases": ["telegram", "tg"],
+    "packages": ["org.telegram.messenger", "org.thunderdog.challegram"]
+  },
+  {
+    "action": "open_chrome",
+    "aliases": ["chrome", "browser", "web"],
+    "packages": ["com.android.chrome"]
+  },
+  {
+    "action": "open_youtube",
+    "aliases": ["youtube", "yt"],
+    "packages": ["com.google.android.youtube"]
+  },
+  {
+    "action": "open_camera",
+    "aliases": ["camera"],
+    "packages": ["com.google.android.GoogleCamera", "com.android.camera"]
+  },
+  {
+    "action": "open_calendar",
+    "aliases": ["calendar"],
+    "packages": ["com.google.android.calendar"]
+  }
+]
